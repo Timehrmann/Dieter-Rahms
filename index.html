@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dieter Rams Gallery — Weniger, aber besser. A minimalist scroll-reveal experience celebrating the design philosophy of Dieter Rams and iconic Braun products.">
+    <title>Dieter Rams — Weniger, aber besser</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================================
+         SECTION 1 — THE VOID (100vh blank hero)
+         ============================================ -->
+    <section id="hero" class="section section--hero" aria-label="Blank canvas">
+        <div class="grid-container">
+            <!-- Intentionally empty. The void is the design. -->
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECTION 2 — THE GRID + MANIFESTO
+         ============================================ -->
+    <section id="manifesto" class="section section--manifesto" aria-label="Design manifesto">
+        <div class="grid-container">
+
+
+            <!-- Manifesto text -->
+            <div class="manifesto-text" data-reveal="text" data-delay="200">
+                <h1 class="manifesto-heading">Weniger,<br>aber besser.</h1>
+                <p class="manifesto-sub">Less, but better.</p>
+            </div>
+
+            <div class="manifesto-attribution" data-reveal="text" data-delay="400">
+                <p class="attribution-name">Dieter Rams</p>
+                <p class="attribution-role">Industrial Designer, 1932–</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECTION 3 — PRODUCT 1: Phonosuper SK 4
+         ============================================ -->
+    <section id="product-sk4" class="section section--product" aria-label="Phonosuper SK 4">
+        <div class="grid-container">
+
+            <!-- Product image: spans col 1–6 -->
+            <figure class="product-image product-image--wide" data-reveal="image" data-delay="300">
+                <img src="braun-sk4.png" alt="Braun Phonosuper SK 4 record player, 1956" loading="lazy">
+            </figure>
+
+            <!-- Product text: spans col 8–11 -->
+            <div class="product-text product-text--right" data-reveal="text" data-delay="100">
+                <span class="product-index">01</span>
+                <h2 class="product-name">Phonosuper SK 4</h2>
+                <p class="product-year">1956</p>
+                <p class="product-description">
+                    Conceived with Hans Gugelot, the SK 4 eliminated every 
+                    superfluous ornament from the radio-phonograph. Its clear 
+                    acrylic lid — earning it the nickname "Snow White's Coffin" — 
+                    made the mechanical interior visible and honest. The form 
+                    follows only the function.
+                </p>
+                <p class="product-principle">
+                    <span class="principle-label">Principle</span>
+                    Good design is as little design as possible.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECTION 4 — PRODUCT 2: ET 66 Calculator
+         ============================================ -->
+    <section id="product-et66" class="section section--product" aria-label="ET 66 Calculator">
+        <div class="grid-container">
+
+            <!-- Product text: spans col 1–4 (left side) -->
+            <div class="product-text product-text--left" data-reveal="text" data-delay="100">
+                <span class="product-index">02</span>
+                <h2 class="product-name">ET 66</h2>
+                <p class="product-year">1987</p>
+                <p class="product-description">
+                    The ET 66 calculator distilled computation to its purest 
+                    visual form. Each key is a perfect circle. The colour 
+                    coding — orange for clear, green for equals — is not 
+                    decoration but functional grammar. It communicates 
+                    through restraint.
+                </p>
+                <p class="product-principle">
+                    <span class="principle-label">Principle</span>
+                    Good design makes a product understandable.
+                </p>
+            </div>
+
+            <!-- Product image: spans col 7–12 (right side, asymmetric) -->
+            <figure class="product-image product-image--offset" data-reveal="image" data-delay="300">
+                <img src="braun-et66.png" alt="Braun ET 66 electronic calculator, 1987" loading="lazy">
+            </figure>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECTION 5 — PRODUCT 3: T3 Pocket Radio
+         ============================================ -->
+    <section id="product-t3" class="section section--product" aria-label="T3 Pocket Radio">
+        <div class="grid-container">
+
+            <!-- Product image: spans col 2–7 (centered-left) -->
+            <figure class="product-image product-image--center" data-reveal="image" data-delay="300">
+                <img src="braun-t3.png" alt="Braun T3 pocket transistor radio, 1958" loading="lazy">
+            </figure>
+
+            <!-- Product text: spans col 9–12 -->
+            <div class="product-text product-text--far-right" data-reveal="text" data-delay="100">
+                <span class="product-index">03</span>
+                <h2 class="product-name">T3 Pocket Radio</h2>
+                <p class="product-year">1958</p>
+                <p class="product-description">
+                    The T3 reduced the portable radio to a palm-sized slab of 
+                    pure geometry. A single dial, a perforated speaker grille, 
+                    a power switch. Nothing else. It proved that miniaturisation 
+                    and elegance are not opposing forces.
+                </p>
+                <p class="product-principle">
+                    <span class="principle-label">Principle</span>
+                    Good design is unobtrusive.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SECTION 6 — PRINCIPLES CODA
+         ============================================ -->
+    <section id="principles" class="section section--principles" aria-label="Ten principles">
+        <div class="grid-container">
+
+
+            <div class="principles-block" data-reveal="text" data-delay="0">
+                <p class="principles-lead">Ten Principles of Good Design</p>
+            </div>
+
+            <ol class="principles-list" data-reveal="text" data-delay="200">
+                <li>Good design is innovative.</li>
+                <li>Good design makes a product useful.</li>
+                <li>Good design is aesthetic.</li>
+                <li>Good design makes a product understandable.</li>
+                <li>Good design is unobtrusive.</li>
+                <li>Good design is honest.</li>
+                <li>Good design is long-lasting.</li>
+                <li>Good design is thorough down to the last detail.</li>
+                <li>Good design is environmentally friendly.</li>
+                <li>Good design is as little design as possible.</li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer id="site-footer" class="section section--footer" aria-label="Site footer">
+        <div class="grid-container">
+            <div class="footer-content" data-reveal="text" data-delay="0">
+                <button id="back-to-top" class="back-to-top" aria-label="Return to top">
+                    ↑ Zurück
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
